@@ -1,0 +1,20 @@
+Onhan Hukuk & Danışmanlık için kurumsal ve profesyonel bir hukuk bürosu web sitesi içeriği oluştur. Site Türkçe olacak ve sadece aşağıdaki bilgileri içerecek:
+
+Büro adı: Onhan Hukuk & Danışmanlık
+15 yıldır aktif olarak hizmet vermektedir
+Hizmet alanları:
+Aile Hukuku
+Ticaret Hukuku
+Ceza Hukuku
+İcra ve İflas Hukuku
+İdare Hukuku
+Vergi Hukuku
+Konum: İzmir, Bayraklı
+Telefon numarası: 0 530 827 30 94
+
+Site içeriği şu bölümlerden oluşsun:
+
+Ana Sayfa (tanıtım yazısı)
+Hakkımızda
+Hizmetler
+İletişim
